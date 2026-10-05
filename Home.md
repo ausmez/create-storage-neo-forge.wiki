@@ -8,20 +8,20 @@ one.
 
 | Page                   | What it covers                                                                                         |
 |------------------------|--------------------------------------------------------------------------------------------------------|
-| [Storage](storage)     | Storage Boxes, Simple Storage Boxes and their upgrades, the Simple Storage Network, the Reserve Barrel |
-| [Backpacks](backpacks) | Backpack tiers and compartments, all 16 upgrades, the Jetpack and its modifiers, Jukebox buffs         |
-| [Passers](passers)     | The Passer and Smart Passer                                                                            |
+| [Storage](Storage)     | Storage Boxes, Simple Storage Boxes and their upgrades, the Simple Storage Network, the Reserve Barrel |
+| [Backpacks](Backpacks) | Backpack tiers and compartments, all 16 upgrades, the Jetpack and its modifiers, Jukebox buffs         |
+| [Passers](Passers)     | The Passer and Smart Passer                                                                            |
 
 ## Customizing the mod
 
-For modpack makers and server owners. Start with the [Customization guide](customization).
+For modpack makers and server owners. Start with the [Customization guide](Customization).
 
 | Page                                             | Pack type     | What it covers                                                             |
 |--------------------------------------------------|---------------|----------------------------------------------------------------------------|
-| [Tags](datapack-tags)                            | Datapack      | Disabling upgrades, modded ores for Ore Mining, refill blacklist, networks |
-| [Jukebox Buffs](datapack-jukebox-buffs)          | Datapack      | Which buffs each music disc gives                                          |
-| [Backpack Models](resource-pack-backpack-models) | Resource pack | Backpack models, textures and Portable Workshop flywheels                  |
-| [Config Reference](config-reference)             | Config files  | Every server and client config option                                      |
+| [Tags](Datapack-Tags)                            | Datapack      | Disabling upgrades, modded ores for Ore Mining, refill blacklist, networks |
+| [Jukebox Buffs](Datapack-Jukebox-Buffs)          | Datapack      | Which buffs each music disc gives                                          |
+| [Backpack Models](Resource-Pack-Backpack-Models) | Resource pack | Backpack models, textures and Portable Workshop flywheels                  |
+| [Config Reference](Config-Reference)             | Config files  | Every server and client config option                                      |
 
 ---
 
