@@ -158,8 +158,7 @@ Filtered Storage Interface
 The blocks a Storage Controller walks through when it scans for its network. Any block in this tag is treated as part of
 the network and searched past.
 
-To contribute items, a block must also have a storage inventory the network understands. Adding a block with no
-inventory only lets the network reach across it.
+To contribute items, a block must be a Simple Storage Box. Adding a block with an inventory (i.e. a Barrel) only lets the network reach across it. It does not make its inventory available to the network.
 
 > **Warning:** only add blocks that are meant to be part of a network. Every block in the tag is scanned, out to the
 > `simpleStorageNetworkRange` [config limit](Config-Reference#storage_network).
