@@ -1,6 +1,4 @@
-### [Create: Storage](Home)
-
----
+[Home](Home)
 
 **Using the mod**
 
